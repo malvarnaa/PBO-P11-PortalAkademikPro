@@ -22,3 +22,5 @@ public class Mahasiswa {
     public String getNamaProdi() { return namaProdi; }
     public int    getAngkatan()  { return angkatan; }
 }
+
+
